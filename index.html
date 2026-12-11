@@ -70,7 +70,7 @@
   <header>
     <div class="brand">PIXEL WEATHER</div>
     <h1>개인정보처리방침</h1>
-    <div class="meta">시행일 2026년 12월 8일</div>
+    <div class="meta">시행일 2026년 12월 11일</div>
     <nav><a href="#ko">한국어</a><a href="#en">English</a></nav>
   </header>
 
@@ -88,16 +88,18 @@
             <tr><td>앱 설정(언어, 단위, 캐릭터 외모·스타일, 즐겨찾는 도시, 알림 시각, 응원 왕관 표시 등)</td><td>앱 기능 제공</td><td>전송하지 않음</td><td>기기 내부에만 저장</td></tr>
             <tr><td>날씨 예보 캐시, 잠금화면·라이브 배경 이미지</td><td>빠른 표시, 배경화면 기능</td><td>전송하지 않음</td><td>기기 내부에만 저장</td></tr>
             <tr><td>광고 ID, 기기·앱 정보, IP 주소(대략적인 위치), 광고 상호작용</td><td>광고 표시와 빈도 제한, 광고 성과 측정, 부정 클릭 방지</td><td>Google AdMob (Google Mobile Ads SDK가 Google로 직접 전송)</td><td>개발자는 받거나 보관하지 않음 (Google 정책에 따름)</td></tr>
+            <tr><td>비정상 종료 정보(오류 내용·스택트레이스, 기기 모델, OS·앱 버전, 앱 설치 식별자(Crashlytics 설치 ID), 발생 시각)</td><td>앱 오류 파악과 수정</td><td>Google Firebase Crashlytics</td><td>개발자가 Firebase 콘솔에서 확인, 90일 후 자동 삭제</td></tr>
           </tbody>
         </table>
       </div>
-      <p>위치 정보는 앱을 사용하는 중에만 요청하며, 백그라운드 갱신과 알림은 마지막으로 저장한 좌표를 사용합니다. 개발자는 이름, 이메일, 연락처를 수집하지 않으며 분석 SDK를 사용하지 않습니다. '광고 보고 응원하기'로 받는 왕관은 기기 내부에만 저장됩니다.</p>
+      <p>위치 정보는 앱을 사용하는 중에만 요청하며, 백그라운드 갱신과 알림은 마지막으로 저장한 좌표를 사용합니다. 개발자는 이름, 이메일, 연락처를 수집하지 않으며 분석 SDK를 사용하지 않습니다. 앱이 비정상 종료되거나 오류가 나면 위 표의 비정상 종료 정보만 Firebase Crashlytics로 전송됩니다. '광고 보고 응원하기'로 받는 왕관은 기기 내부에만 저장됩니다.</p>
     </section>
 
     <section>
       <h2>2. 제3자 제공</h2>
       <p>날씨 예보·대기질·도시 검색을 위해 위도·경도 또는 검색어가 <a href="https://www.met.no/en">MET Norway</a>와 <a href="https://openweathermap.org/">OpenWeather</a>로 HTTPS를 통해 전송됩니다. 각 제공처의 데이터 처리는 <a href="https://api.met.no/doc/TermsOfService">MET Norway 이용 약관</a>과 <a href="https://openweather.co.uk/privacy-policy">OpenWeather 개인정보처리방침</a>을 따릅니다.</p>
       <p>광고: 앱은 Google AdMob(Google Mobile Ads SDK)으로 배너 광고와, 사용자가 원할 때만 보는 보상형 광고를 표시합니다. 이 SDK는 위 표의 광고 관련 정보를 Google에 전송하며, 처리 방식은 <a href="https://policies.google.com/technologies/partner-sites">Google 파트너 사이트 데이터 사용 정책</a>과 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 따릅니다. 유럽경제지역·영국·스위스 사용자에게는 앱을 시작할 때 광고 동의를 묻고, 앱 설정의 '광고 개인정보 설정'에서 언제든 바꿀 수 있습니다. 맞춤 광고를 원하지 않으면 Android 설정 &gt; Google &gt; 광고에서 광고 ID를 재설정하거나 삭제할 수 있습니다. 광고는 청소년 이용가 이하 등급으로 제한합니다.</p>
+      <p>오류 보고: 앱 오류를 고치기 위해 Google Firebase Crashlytics를 사용합니다. 비정상 종료 정보는 Google 서버에 저장되며 처리 방식은 <a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호</a>와 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 따릅니다.</p>
       <p>이 외에 개인정보를 제3자에게 판매하거나 제공하지 않습니다.</p>
     </section>
 
@@ -131,7 +133,7 @@
 
   <article id="en" lang="en">
     <h2 style="font-size:1.5rem">Privacy Policy</h2>
-    <p class="meta">Effective date: December 8, 2026</p>
+    <p class="meta">Effective date: December 11, 2026</p>
     <p class="lede">Pixel Weather ("the app") has no accounts and the developer operates no servers. The app uses only the minimum information needed to show the weather, and shows Google AdMob ads to stay free.</p>
 
     <section>
@@ -145,16 +147,18 @@
             <tr><td>App settings (language, units, character appearance and style, favorite cities, notification time, supporter crown preference, etc.)</td><td>App features</td><td>Not sent</td><td>On device only</td></tr>
             <tr><td>Forecast cache, lock screen and live wallpaper images</td><td>Fast display, wallpaper features</td><td>Not sent</td><td>On device only</td></tr>
             <tr><td>Advertising ID, device and app information, IP address (approximate location), ad interactions</td><td>Showing ads and limiting their frequency, measuring ad performance, preventing ad fraud</td><td>Google AdMob (sent directly to Google by the Google Mobile Ads SDK)</td><td>Not received or stored by the developer (governed by Google's policies)</td></tr>
+            <tr><td>Crash information (error details and stack trace, device model, OS and app version, app installation identifier (Crashlytics installation ID), time of the crash)</td><td>Finding and fixing app errors</td><td>Google Firebase Crashlytics</td><td>Viewed by the developer in the Firebase console, deleted automatically after 90 days</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Location is requested only while you use the app. Background refresh and notifications use the last saved coordinates. The developer does not collect names, emails or contacts, and the app contains no analytics SDK. The crown earned through “Watch an ad to cheer” is stored on your device only.</p>
+      <p>Location is requested only while you use the app. Background refresh and notifications use the last saved coordinates. The developer does not collect names, emails or contacts, and the app contains no analytics SDK. When the app crashes or hits an error, only the crash information in the table above is sent to Firebase Crashlytics. The crown earned through “Watch an ad to cheer” is stored on your device only.</p>
     </section>
 
     <section>
       <h2>2. Third parties</h2>
       <p>To fetch weather forecasts, air quality and city search results, latitude/longitude or search text is sent over HTTPS to <a href="https://www.met.no/en">MET Norway</a> and <a href="https://openweathermap.org/">OpenWeather</a>, whose handling is governed by the <a href="https://api.met.no/doc/TermsOfService">MET Norway Terms of Service</a> and the <a href="https://openweather.co.uk/privacy-policy">OpenWeather Privacy Policy</a>.</p>
       <p>Ads: the app shows banner ads, and rewarded ads only when you choose to watch one, through Google AdMob (Google Mobile Ads SDK). The SDK sends the ad-related information in the table above to Google, whose handling is governed by <a href="https://policies.google.com/technologies/partner-sites">Google’s policy on partner sites</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Users in the EEA, the UK and Switzerland are asked for ad consent when the app starts and can change it any time under “Ad privacy choices” in the app settings. To opt out of personalized ads, reset or delete your advertising ID in Android Settings &gt; Google &gt; Ads. Ads are limited to teen-rated content or milder.</p>
+      <p>Crash reports: the app uses Google Firebase Crashlytics to fix app errors. Crash information is stored on Google's servers and handled under <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
       <p>We do not sell or share personal information with anyone else.</p>
     </section>
 
