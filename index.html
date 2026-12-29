@@ -85,14 +85,14 @@
           <tbody>
             <tr><td>기기 위치(대략적인 위치)</td><td>현재 위치의 날씨·대기질 조회</td><td>MET Norway, OpenWeather (위도·경도만 전송)</td><td>마지막으로 선택한 위치의 좌표를 기기 내부에만 저장</td></tr>
             <tr><td>도시 검색어</td><td>도시 검색</td><td>OpenWeather Geocoding API (보조로 OS 기본 지오코더)</td><td>저장하지 않음 (선택한 도시는 기기 내부에 저장)</td></tr>
-            <tr><td>앱 설정(언어, 단위, 캐릭터 외모·스타일, 즐겨찾는 도시, 알림 시각, 응원 왕관 표시 등)</td><td>앱 기능 제공</td><td>전송하지 않음</td><td>기기 내부에만 저장</td></tr>
+            <tr><td>앱 설정(언어, 단위, 캐릭터 외모·스타일, 즐겨찾는 도시, 알림 시각, 왕관 표시 등)</td><td>앱 기능 제공</td><td>전송하지 않음</td><td>기기 내부에만 저장</td></tr>
             <tr><td>날씨 예보 캐시, 잠금화면·라이브 배경 이미지</td><td>빠른 표시, 배경화면 기능</td><td>전송하지 않음</td><td>기기 내부에만 저장</td></tr>
             <tr><td>광고 ID, 기기·앱 정보, IP 주소(대략적인 위치), 광고 상호작용</td><td>광고 표시와 빈도 제한, 광고 성과 측정, 부정 클릭 방지</td><td>Google AdMob (Google Mobile Ads SDK가 Google로 직접 전송)</td><td>개발자는 받거나 보관하지 않음 (Google 정책에 따름)</td></tr>
             <tr><td>비정상 종료 정보(오류 내용·스택트레이스, 기기 모델, OS·앱 버전, 앱 설치 식별자(Crashlytics 설치 ID), 발생 시각)</td><td>앱 오류 파악과 수정</td><td>Google Firebase Crashlytics</td><td>개발자가 Firebase 콘솔에서 확인, 90일 후 자동 삭제</td></tr>
           </tbody>
         </table>
       </div>
-      <p>위치 정보는 앱을 사용하는 중에만 요청하며, 백그라운드 갱신과 알림은 마지막으로 저장한 좌표를 사용합니다. 개발자는 이름, 이메일, 연락처를 수집하지 않으며 분석 SDK를 사용하지 않습니다. 앱이 비정상 종료되거나 오류가 나면 위 표의 비정상 종료 정보만 Firebase Crashlytics로 전송됩니다. '광고 보고 응원하기'로 받는 왕관은 기기 내부에만 저장됩니다. Pro 위젯 구매는 Google Play가 결제를 처리하며, 개발자는 카드 번호 같은 결제 수단 정보를 받지 않습니다. 개발자는 Google Play Console에서 주문 번호, 상품, 금액, 구매 국가 같은 주문 내역만 볼 수 있고, 앱은 구매 여부를 기기에 저장한 뒤 Google Play에서 확인합니다.</p>
+      <p>위치 정보는 앱을 사용하는 중에만 요청하며, 백그라운드 갱신과 알림은 마지막으로 저장한 좌표를 사용합니다. 개발자는 이름, 이메일, 연락처를 수집하지 않으며 분석 SDK를 사용하지 않습니다. 앱이 비정상 종료되거나 오류가 나면 위 표의 비정상 종료 정보만 Firebase Crashlytics로 전송됩니다. 보상형 광고 한 편을 시청해 받은 금색 왕관은 기기 내부에만 저장됩니다. Pro 위젯 구매는 Google Play가 결제를 처리하며, 개발자는 카드 번호 같은 결제 수단 정보를 받지 않습니다. 개발자는 Google Play Console에서 주문 번호, 상품, 금액, 구매 국가 같은 주문 내역만 볼 수 있고, 앱은 구매 여부를 기기에 저장한 뒤 Google Play에서 확인합니다.</p>
     </section>
 
     <section>
@@ -144,14 +144,14 @@
           <tbody>
             <tr><td>Device location (approximate)</td><td>Weather and air quality for your current location</td><td>MET Norway, OpenWeather (latitude/longitude only)</td><td>Coordinates of the last selected location, on device only</td></tr>
             <tr><td>City search text</td><td>City search</td><td>OpenWeather Geocoding API (with OS geocoder fallback)</td><td>Not stored (the chosen city is stored on device)</td></tr>
-            <tr><td>App settings (language, units, character appearance and style, favorite cities, notification time, supporter crown preference, etc.)</td><td>App features</td><td>Not sent</td><td>On device only</td></tr>
+            <tr><td>App settings (language, units, character appearance and style, favorite cities, notification time, crown visibility preference, etc.)</td><td>App features</td><td>Not sent</td><td>On device only</td></tr>
             <tr><td>Forecast cache, lock screen and live wallpaper images</td><td>Fast display, wallpaper features</td><td>Not sent</td><td>On device only</td></tr>
             <tr><td>Advertising ID, device and app information, IP address (approximate location), ad interactions</td><td>Showing ads and limiting their frequency, measuring ad performance, preventing ad fraud</td><td>Google AdMob (sent directly to Google by the Google Mobile Ads SDK)</td><td>Not received or stored by the developer (governed by Google's policies)</td></tr>
             <tr><td>Crash information (error details and stack trace, device model, OS and app version, app installation identifier (Crashlytics installation ID), time of the crash)</td><td>Finding and fixing app errors</td><td>Google Firebase Crashlytics</td><td>Viewed by the developer in the Firebase console, deleted automatically after 90 days</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Location is requested only while you use the app. Background refresh and notifications use the last saved coordinates. The developer does not collect names, emails or contacts, and the app contains no analytics SDK. When the app crashes or hits an error, only the crash information in the table above is sent to Firebase Crashlytics. The crown earned through “Watch an ad to cheer” is stored on your device only. Pro widget purchases are processed by Google Play; the developer never receives payment details such as card numbers. The developer can see only order details such as the order number, product, price and country in Google Play Console, and the app stores whether you own Pro on your device and checks it with Google Play.</p>
+      <p>Location is requested only while you use the app. Background refresh and notifications use the last saved coordinates. The developer does not collect names, emails or contacts, and the app contains no analytics SDK. When the app crashes or hits an error, only the crash information in the table above is sent to Firebase Crashlytics. The gold crown earned by watching one rewarded ad is stored on your device only. Pro widget purchases are processed by Google Play; the developer never receives payment details such as card numbers. The developer can see only order details such as the order number, product, price and country in Google Play Console, and the app stores whether you own Pro on your device and checks it with Google Play.</p>
     </section>
 
     <section>
